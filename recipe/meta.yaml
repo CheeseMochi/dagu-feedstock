@@ -2,11 +2,11 @@
 # binaries. Upstream builds a single static Go binary with the web UI embedded (the UI needs a
 # Node build), so this recipe ships their binary rather than rebuilding it; see README.md.
 # .github/scripts/bump_dagu_version.py updates the version and the four checksums below.
-{% set version = "2.30.1" %}
-{% set sha_osx_arm64 = "77b40806d1ef1cfa8df2bf524d58637d2843d697d436879f465a4c214435d1aa" %}
-{% set sha_osx_64 = "a4102cb4c2545c260ea1b47e0a35fd0eafe674551d045b27d75cde3c4b6d7eb7" %}
-{% set sha_linux_64 = "c50565efcde0bb29f322046315f4b8bb4fc36c6e1685f581e5fb9e307de8664e" %}
-{% set sha_linux_aarch64 = "5d53bfab3fec0df4ac62ae75db32e79daed05b0a449e9f35f03d63e1338a9c96" %}
+{% set version = "2.31.1" %}
+{% set sha_osx_arm64 = "862c95254f05a29a60460b17c5746b79477e7d8ee1cae07a05457945c579fa76" %}
+{% set sha_osx_64 = "5f5ba8439ea23d80be1a8cf299a42a04de3f1d5b64199a800a5dd404dd0a7255" %}
+{% set sha_linux_64 = "883c77a59b7bf050787b440e1d42ad928cd9dc180b8e64b546c5d8fe33854cfc" %}
+{% set sha_linux_aarch64 = "27264951508cfbcddcaef39529c6c0209ad9aa3c303499f12139b6f91f15b563" %}
 {% set base = "https://github.com/dagucloud/dagu/releases/download/v" ~ version ~ "/dagu_" ~ version %}
 
 package:
